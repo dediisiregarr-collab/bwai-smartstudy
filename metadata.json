@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study Planner",
+  "description": "A productivity assistant that generates realistic and effective study schedules for university students based on deadlines, course difficulty, and break recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
